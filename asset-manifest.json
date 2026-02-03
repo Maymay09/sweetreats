@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.js": "/sweetreats/static/js/main.2bb49cd8.js",
+    "static/media/valentine.mp3": "/sweetreats/static/media/valentine.7ba38760ac0c45dd2d83.mp3",
+    "static/media/valentine3.jpeg": "/sweetreats/static/media/valentine3.9130b6843202516ea7ed.jpeg",
+    "static/media/valentine7.jpeg": "/sweetreats/static/media/valentine7.8330cab3d433e4714aaf.jpeg",
+    "static/media/valentine4.jpeg": "/sweetreats/static/media/valentine4.f57faadc3ef90052cb42.jpeg",
+    "static/media/valentine8.jpeg": "/sweetreats/static/media/valentine8.53b7cc0a348bbc668df6.jpeg",
+    "static/media/valentine1.jpeg": "/sweetreats/static/media/valentine1.d72424e5d95885e0cb2d.jpeg",
+    "static/media/valentine6.jpeg": "/sweetreats/static/media/valentine6.8fd59e54bfcc736c8a79.jpeg",
+    "static/media/valentine5.jpeg": "/sweetreats/static/media/valentine5.dbe8909209600a40aaf5.jpeg",
+    "static/media/valentine2.jpeg": "/sweetreats/static/media/valentine2.e847c37532f11c91bdf5.jpeg",
+    "index.html": "/sweetreats/index.html",
+    "main.2bb49cd8.js.map": "/sweetreats/static/js/main.2bb49cd8.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.2bb49cd8.js"
+  ]
+}
